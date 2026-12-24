@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="My last year on GitHub: 239 contributions this year, 44 active days, 4 day longest streak, 29 on the busiest day.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="My last year on GitHub: 255 contributions this year, 44 active days, 4 day longest streak, 29 on the busiest day.">
 <style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.b{animation:u .9s cubic-bezier(.2,.8,.3,1) both}@keyframes u{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}@media (prefers-reduced-motion:reduce){.b{animation:none}}</style>
 <rect width="900" height="560" rx="20" fill="#1B1730"/>
-<text x="36" y="72" font-size="44" font-weight="800" fill="#fff">239</text>
+<text x="36" y="72" font-size="44" font-weight="800" fill="#fff">255</text>
 <text x="36" y="101" font-size="18" fill="#CFCAE6">contributions this year</text>
 <text x="254" y="72" font-size="44" font-weight="800" fill="#fff">44</text>
 <text x="254" y="101" font-size="18" fill="#CFCAE6">active days</text>
@@ -481,7 +481,8 @@
 <path fill="#2A2547" d="M787.0 463.7l11.4 4.0v4.0l-11.4 -4.0z"/><path fill="#231E3D" d="M807.8 461.2l-9.4 6.5v4.0l9.4 -6.5z"/><path fill="#39325C" d="M796.4 457.2l11.4 4.0l-9.4 6.5l-11.4 -4.0z"/>
 <path fill="#C48F17" d="M776.0 341.3l11.4 4.0v134.0l-11.4 -4.0z"/><path fill="#A47611" d="M796.8 338.8l-9.4 6.5v134.0l9.4 -6.5z"/><path fill="#F0B429" d="M785.4 334.8l11.4 4.0l-9.4 6.5l-11.4 -4.0z"/>
 <path fill="#7466D9" d="M765.0 414.5l11.4 4.0v68.4l-11.4 -4.0z"/><path fill="#6054BB" d="M785.8 412.0l-9.4 6.5v68.4l9.4 -6.5z"/><path fill="#9A8CFF" d="M774.4 408.0l11.4 4.0l-9.4 6.5l-11.4 -4.0z"/>
-<path fill="#4F4699" d="M754.0 460.4l11.4 4.0v30.1l-11.4 -4.0z"/><path fill="#41397F" d="M774.8 457.9l-9.4 6.5v30.1l9.4 -6.5z"/><path fill="#6A5FC4" d="M763.4 453.9l11.4 4.0l-9.4 6.5l-11.4 -4.0z"/>
+<path fill="#C48F17" d="M754.0 388.9l11.4 4.0v101.6l-11.4 -4.0z"/><path fill="#A47611" d="M774.8 386.4l-9.4 6.5v101.6l9.4 -6.5z"/><path fill="#F0B429" d="M763.4 382.4l11.4 4.0l-9.4 6.5l-11.4 -4.0z"/>
+<path fill="#2A2547" d="M743.0 494.1l11.4 4.0v4.0l-11.4 -4.0z"/><path fill="#231E3D" d="M763.8 491.6l-9.4 6.5v4.0l9.4 -6.5z"/><path fill="#39325C" d="M752.4 487.6l11.4 4.0l-9.4 6.5l-11.4 -4.0z"/>
 </g>
-<text x="36" y="530" font-size="17" fill="#CFCAE6">Each building is one day. Updated 23 Dec 2026</text>
+<text x="36" y="530" font-size="17" fill="#CFCAE6">Each building is one day. Updated 24 Dec 2026</text>
 </svg>
